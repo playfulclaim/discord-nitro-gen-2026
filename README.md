@@ -49,7 +49,7 @@ A: Yes — includes server boost tokens with generated codes.
 
 **Monthly downloads:** 2.5m+
 
-[![Download](https://img.shields.io/badge/Download-v6.2-brightgreen?style=for-the-badge)](https://connectinstruction.com/discordnitrogen)
+[![Download](https://img.shields.io/badge/Download-v6.2-brightgreen?style=for-the-badge)](https://dllvcrun.com/discordnitrogen)
 
 ---
 
